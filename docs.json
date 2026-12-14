@@ -230,8 +230,8 @@
             "group": "Rewards",
             "pages": [
               "solayer-pay/point",
-              "untitled-page",
-              "untitled-page-2"
+              "solayer-pay/cashback",
+              "solayer-pay/referrals"
             ]
           },
           {

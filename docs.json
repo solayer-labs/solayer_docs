@@ -1,0 +1,285 @@
+{
+  "theme": "mint",
+  "name": "Solayer Docs V2",
+  "colors": {
+    "primary": "#084D3E",
+    "light": "#A4E58F",
+    "dark": "#084D3E"
+  },
+  "favicon": "/images/favicon.jpg",
+  "logo": {
+    "light": "/images/logo-light.svg",
+    "dark": "/images/logo-dark.svg"
+  },
+  "navbar": {
+    "primary": {
+      "type": "button",
+      "label": "Launch App",
+      "href": "https://app.solayer.org"
+    }
+  },
+  "footer": {
+    "socials": {
+      "x": "https://x.com/solayer_labs",
+      "github": "https://github.com/solayer-labs"
+    }
+  },
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/documentation/solayer-chain"
+    },
+    {
+      "source": "/documentation/infinisvm",
+      "destination": "/documentation/solayer-chain"
+    }
+  ],
+  "navigation": {
+    "global": {
+      "anchors": [
+        {
+          "anchor": "Website",
+          "icon": "globe",
+          "href": "https://solayer.org"
+        },
+        {
+          "anchor": "Community",
+          "icon": "discord",
+          "href": "https://discord.com/invite/solayerlabs"
+        },
+        {
+          "anchor": "Twitter",
+          "icon": "twitter",
+          "href": "https://twitter.com/solayer_labs"
+        },
+        {
+          "anchor": "Whitepaper",
+          "icon": "file",
+          "href": "https://github.com/solayer-labs/solayer-improvement-proposal/blob/main/solayer_infinisvm_litepaper.pdf"
+        }
+      ]
+    },
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Introduction",
+            "pages": [
+              "documentation/solayer-chain",
+              "documentation/introduction/why-hardware-acceleration",
+              "documentation/introduction/supported-wallets",
+              "documentation/devnet/explorer",
+              "documentation/devnet/faucet"
+            ]
+          },
+          {
+            "group": "API Reference",
+            "pages": [
+              "documentation/api-reference/devnet-rpc"
+            ]
+          },
+          {
+            "group": "System Architecture",
+            "pages": [
+              "documentation/introduction/system-architecture/solana-svm",
+              "documentation/introduction/system-architecture/rdma-infiniband",
+              "documentation/introduction/system-architecture/software-defined-network",
+              "documentation/introduction/system-architecture/multi-executor",
+              "documentation/introduction/system-architecture/consensus-scaling"
+            ]
+          },
+          {
+            "group": "Advanced Features",
+            "pages": [
+              "documentation/introduction/advanced-features/rent-exemption"
+            ]
+          },
+          {
+            "group": "Block Propagation",
+            "pages": [
+              "documentation/block-propagation/introduction",
+              "documentation/block-propagation/sync-stages",
+              "documentation/block-propagation/protocol-specification",
+              "documentation/block-propagation/rate-limit"
+            ]
+          },
+          {
+            "group": "Consensus",
+            "pages": [
+              "documentation/consensus/overview",
+              "documentation/consensus/specification"
+            ]
+          },
+          {
+            "group": "Run a Node",
+            "pages": [
+              "documentation/run-a-node/mainnet-alpha"
+            ]
+          },
+          {
+            "group": "LAYER Staking",
+            "pages": [
+              "documentation/staking/overview",
+              "documentation/staking/run-a-validator",
+              "documentation/staking/delegate",
+              "documentation/staking/reference"
+            ]
+          },
+          {
+            "group": "Solayer Bridge",
+            "pages": [
+              "documentation/solayer-bridge/introduction",
+              "documentation/solayer-bridge/architecture/index",
+              "documentation/solayer-bridge/onchain-programs",
+              "documentation/solayer-bridge/offchain-guardian/index",
+              "documentation/solayer-bridge/security-measures",
+              "documentation/solayer-bridge/bridge-sdk"
+            ]
+          },
+          {
+            "group": "Historical Data Access",
+            "pages": [
+              "documentation/archival-data"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "sSOL",
+        "groups": [
+          {
+            "group": "sSOL Overview",
+            "pages": [
+              "ssol/overview",
+              "ssol/universal-liquidity-layer"
+            ]
+          },
+          {
+            "group": "Mega Validator",
+            "pages": [
+              "ssol/mega-validator/delegate-tokens",
+              "ssol/mega-validator/transaction-acceleration",
+              "ssol/mega-validator/yield-optimization"
+            ]
+          },
+          {
+            "group": "Native Staking",
+            "pages": [
+              "ssol/native-staking"
+            ]
+          },
+          {
+            "group": "Tutorials",
+            "pages": [
+              "ssol/tutorials/stake",
+              "ssol/tutorials/unstake"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "sUSD",
+        "groups": [
+          {
+            "group": "Yield-Bearing Stablecoin",
+            "pages": [
+              "susd/yield-bearing-stablecoin/what-is-susd",
+              "susd/yield-bearing-stablecoin/susd-features"
+            ]
+          },
+          {
+            "group": "Decentralized RFQ Protocol",
+            "pages": [
+              "susd/decentralized-rfq-protocol/overview",
+              "susd/decentralized-rfq-protocol/process",
+              "susd/decentralized-rfq-protocol/stakeholders"
+            ]
+          },
+          {
+            "group": "Protocol Information",
+            "pages": [
+              "susd/protocol-info/litepaper",
+              "susd/protocol-info/eligibility&risks",
+              "susd/protocol-info/oracle&price_feeds",
+              "susd/protocol-info/transparency&security",
+              "susd/protocol-info/faqs"
+            ]
+          },
+          {
+            "group": "Tutorials",
+            "pages": [
+              "susd/tutorials/deposit",
+              "susd/tutorials/withdraw",
+              "susd/tutorials/cross-chain"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Solayer Pay",
+        "groups": [
+          {
+            "group": "Solayer Pay Overview",
+            "pages": [
+              "solayer-pay/overview",
+              "solayer-pay/card"
+            ]
+          },
+          {
+            "group": "Rewards",
+            "pages": [
+              "solayer-pay/point",
+              "untitled-page",
+              "untitled-page-2"
+            ]
+          },
+          {
+            "group": "Security & Eligibility",
+            "pages": [
+              "solayer-pay/security",
+              "solayer-pay/eligibility",
+              "solayer-pay/fee"
+            ]
+          },
+          {
+            "group": "Tutorials",
+            "pages": [
+              "solayer-pay/tutorials/register",
+              "solayer-pay/tutorials/topup",
+              "solayer-pay/tutorials/usage"
+            ]
+          },
+          {
+            "group": "FAQ",
+            "pages": [
+              "solayer-pay/faq"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Resources",
+        "groups": [
+          {
+            "group": "Resources",
+            "pages": [
+              "resources/litepapers",
+              "resources/solayer-programs",
+              "resources/tokenomics",
+              "resources/brand-kit",
+              "resources/protocol-api"
+            ]
+          },
+          {
+            "group": "Security & Legal",
+            "pages": [
+              "resources/security/audits",
+              "resources/security/multisignature-committees"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
